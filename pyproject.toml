@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fivezones"
+version = "0.1.0"
+description = "初中地理：地球五带（热带 / 北温带 / 南温带 / 北寒带 / 南寒带）"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "eastyou" }]
+keywords = ["python", "education", "cli", "geography"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Natural Language :: Chinese (Simplified)",
+]
+
+[project.scripts]
+fivezones = "fivezones.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/eastyou/fivezones"
+Source = "https://github.com/eastyou/fivezones"
+
+[tool.setuptools]
+packages = ["fivezones"]
